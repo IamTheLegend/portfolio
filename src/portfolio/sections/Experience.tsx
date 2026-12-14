@@ -47,31 +47,31 @@ export function Experience() {
                 {"Leading the platform 180K+ AWS partners use to sell with AWS"}
               </h3>
               <p className="career-description">
-                {"I lead engineering projects on AWS Partner Central, the platform 180K+ partners use to co-sell with AWS, in a program representing ~$5B in business value. The largest so far was Partner Central 3.0, a 10-engineer effort that brought partners' co-sell workflows into the AWS Console."}
+                {"I lead engineering projects on AWS Partner Central, the platform 180K+ partners use to co-sell with AWS. The largest so far was a 10-engineer effort that moved partners' co-sell workflows off Salesforce and into the native AWS Console."}
               </p>
               <div className="outcomes">
                 <div className="outcome">
                   <strong>
-                    {"~$400M initiative"}
+                    {"$2.5B projected revenue"}
                   </strong>
                   <span>
-                    {"Built the privacy-preserving pilot that matched ~250K AWS and partner accounts for an initiative tied to ~$400M in estimated revenue."}
+                    {"Took Partner Account Matching from concept to pilot on AWS Clean Rooms, connecting 8K+ accounts with $2.5B in projected revenue over two years."}
                   </span>
                 </div>
                 <div className="outcome">
                   <strong>
-                    {"2x faster for partners"}
+                    {"Safer releases"}
                   </strong>
                   <span>
-                    {"Partner Central pages now load more than twice as fast, with monitoring that rolls back bad releases automatically."}
+                    {"Built monitoring that catches problems early and rolls back bad deployments automatically, and made the partner event pipeline lossless."}
                   </span>
                 </div>
                 <div className="outcome">
                   <strong>
-                    {"98% AI adoption"}
+                    {"AI Ambassador"}
                   </strong>
                   <span>
-                    {"Co-designed an agentic engineering method now used across ~450 engineers. It cut one project's plan by about 40%."}
+                    {"Drove AI-assisted engineering adoption across a 450-engineer organization."}
                   </span>
                 </div>
               </div>
@@ -144,10 +144,10 @@ export function Experience() {
                 </div>
                 <div className="outcome">
                   <strong>
-                    {"~30% faster HR workflows"}
+                    {"30% faster HR apps"}
                   </strong>
                   <span>
-                    {"Optimized 3,000+ APIs across the 5 apps employees and HR use every day."}
+                    {"Cut average response time across the 5 apps employees and HR use every day."}
                   </span>
                 </div>
               </div>
@@ -218,7 +218,7 @@ export function Experience() {
                     {"70+ bugs"}
                   </strong>
                   <span>
-                    {"Production compiler bugs found through automated testing."}
+                    {"Compiler defects caught before they reached production."}
                   </span>
                 </div>
                 <div className="outcome">
@@ -296,10 +296,10 @@ export function Experience() {
                 </div>
                 <div className="outcome">
                   <strong>
-                    {"60% faster delivery"}
+                    {"1,000+ hours saved"}
                   </strong>
                   <span>
-                    {"Shared Angular libraries that other teams adopted cut development time by 60%."}
+                    {"A reusable charting plugin that eliminated 80% of new dashboard widget work."}
                   </span>
                 </div>
               </div>
